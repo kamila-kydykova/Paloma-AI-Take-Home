@@ -1,0 +1,50 @@
+[
+  {
+    "email": "maya@sunrisecreative.com",
+    "first_name": "Maya",
+    "last_name": "Tran",
+    "company": "Sunrise Creative",
+    "persona": "agency_owner",
+    "lifecycle_stage": "lead"
+  },
+  {
+    "email": "alex@pixelnorth.co",
+    "first_name": "Alex",
+    "last_name": "Rivera",
+    "company": "Pixel North",
+    "persona": "agency_owner",
+    "lifecycle_stage": "lead"
+  },
+  {
+    "email": "jordan@brightloop.io",
+    "first_name": "Jordan",
+    "last_name": "Lee",
+    "company": "BrightLoop",
+    "persona": "operations_manager",
+    "lifecycle_stage": "subscriber"
+  },
+  {
+    "email": "sam@atelierworks.studio",
+    "first_name": "Sam",
+    "last_name": "Nolan",
+    "company": "Atelier Works",
+    "persona": "operations_manager",
+    "lifecycle_stage": "subscriber"
+  },
+  {
+    "email": "riley@nightjar.design",
+    "first_name": "Riley",
+    "last_name": "Khan",
+    "company": "Nightjar Design",
+    "persona": "creative_lead",
+    "lifecycle_stage": "lead"
+  },
+  {
+    "email": "taylor@fabrikagency.com",
+    "first_name": "Taylor",
+    "last_name": "Owens",
+    "company": "Fabrik Agency",
+    "persona": "creative_lead",
+    "lifecycle_stage": "subscriber"
+  }
+]
